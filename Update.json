@@ -1,9 +1,9 @@
 
 {
-  "latestVersion": "0.12.1",
-  "latestVersionCode": 4,
-  "minVersionCode": 4,
+  "latestVersion": "0.12.2",
+  "latestVersionCode": 5,
+  "minVersionCode": 5,
   "forceUpdate": true,
-  "downloadUrl": "https://github.com/secourxbox9-prog/Fluix-Android-Updates/releases/download/v0.12.1/Fluix.Video.Premium.apk",
+  "downloadUrl": "https://github.com/secourxbox9-prog/Fluix-Android-Updates/releases/download/v0.12.2/Fluix.Video.Premium.apk",
   "message": "Une mise à jour corrective obligatoire est disponible."
 }
