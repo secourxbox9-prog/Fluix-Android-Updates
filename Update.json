@@ -1,8 +1,8 @@
 {
-  "latestVersion": "0.13",
-  "latestVersionCode": 6,
-  "minVersionCode": 6,
+  "latestVersion": "2026.12.20.1",
+  "latestVersionCode": 8,
+  "minVersionCode": 8,
   "forceUpdate": true,
-  "downloadUrl": "https://github.com/secourxbox9-prog/Fluix-Android-Updates/releases/download/v0.13/Fluix.Video.Premium.apk",
-  "message": "Une nouvelle version de Fluix Vidéo Premium est disponible avec les notifications Android."
+  "downloadUrl": "https://github.com/secourxbox9-prog/Fluix-Android-Updates/releases/download/v2026.12.20.1/Fluix.Video.Premium.apk",
+  "message": "Une nouvelle version de Fluix Vidéo Premium est disponible."
 }
